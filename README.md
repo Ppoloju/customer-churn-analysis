@@ -78,6 +78,3 @@ The analysis is observational, so the relationships found are associations and d
 
 ## Credits
 Dataset: IBM sample data sets, distributed through Kaggle.
-
-## License
-MIT
